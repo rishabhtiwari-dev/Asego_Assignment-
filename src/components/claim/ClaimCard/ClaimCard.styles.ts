@@ -1,0 +1,170 @@
+import { StyleSheet } from 'react-native';
+import { COLORS, RADII, SHADOWS, SPACING, TYPOGRAPHY } from '../../../theme';
+
+export const styles = StyleSheet.create({
+  card: {
+    backgroundColor: COLORS.surface,
+    borderRadius: RADII.lg,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    padding: SPACING.md,
+    marginBottom: SPACING.sm,
+    ...SHADOWS.card,
+  },
+  headerRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    gap: SPACING.xs,
+    marginBottom: SPACING.xs,
+  },
+  claimNumberPill: {
+    backgroundColor: COLORS.surfaceMuted,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: RADII.sm,
+    paddingHorizontal: SPACING.xs,
+    paddingVertical: 3,
+  },
+  claimNumberText: {
+    ...TYPOGRAPHY.mono,
+    fontSize: 11.5,
+    color: COLORS.textSecondary,
+  },
+  claimType: {
+    ...TYPOGRAPHY.h3,
+    color: COLORS.textPrimary,
+    marginBottom: 2,
+  },
+  policySubtitle: {
+    ...TYPOGRAPHY.caption,
+    color: COLORS.textSecondary,
+    marginBottom: SPACING.sm,
+  },
+  summaryStrip: {
+    flexDirection: 'row',
+    backgroundColor: COLORS.surfaceMuted,
+    borderRadius: RADII.md,
+    padding: SPACING.xs + 2,
+    marginBottom: SPACING.sm,
+    gap: SPACING.sm,
+  },
+  summaryCell: {
+    flex: 1,
+  },
+  summaryLabel: {
+    ...TYPOGRAPHY.caption,
+    fontSize: 11,
+    color: COLORS.textMuted,
+  },
+  summaryValue: {
+    ...TYPOGRAPHY.bodySmall,
+    fontWeight: '700',
+    color: COLORS.textPrimary,
+    marginTop: 1,
+  },
+  timelineHeaderRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingVertical: SPACING.xs,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.border,
+  },
+  timelineHeaderText: {
+    ...TYPOGRAPHY.caption,
+    fontWeight: '700',
+    color: COLORS.teal700,
+    textTransform: 'uppercase',
+    letterSpacing: 0.4,
+  },
+  expandRow: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 4,
+  },
+  expandText: {
+    ...TYPOGRAPHY.caption,
+    color: COLORS.textSecondary,
+    fontWeight: '600',
+  },
+  descriptionText: {
+    ...TYPOGRAPHY.bodySmall,
+    color: COLORS.textSecondary,
+    marginTop: SPACING.xs,
+    marginBottom: SPACING.sm,
+  },
+  docsLabel: {
+    ...TYPOGRAPHY.caption,
+    fontWeight: '700',
+    color: COLORS.textPrimary,
+    marginTop: SPACING.sm,
+    marginBottom: SPACING.xs,
+  },
+  docsList: {
+    gap: SPACING.xs,
+  },
+  docChip: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    backgroundColor: COLORS.surfaceMuted,
+    borderWidth: 1,
+    borderColor: COLORS.border,
+    borderRadius: RADII.md,
+    padding: SPACING.xs,
+    gap: SPACING.xs + 2,
+  },
+  docThumbImage: {
+    width: 38,
+    height: 38,
+    borderRadius: RADII.sm,
+    backgroundColor: COLORS.border,
+  },
+  docThumbIconBox: {
+    width: 38,
+    height: 38,
+    borderRadius: RADII.sm,
+    backgroundColor: COLORS.teal50,
+    borderWidth: 1,
+    borderColor: COLORS.teal100,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  docThumbExtText: {
+    ...TYPOGRAPHY.caption,
+    fontSize: 10,
+    fontWeight: '800',
+    color: COLORS.teal700,
+  },
+  docMeta: {
+    flex: 1,
+  },
+  docName: {
+    ...TYPOGRAPHY.bodySmall,
+    fontWeight: '600',
+    color: COLORS.textPrimary,
+  },
+  docSize: {
+    ...TYPOGRAPHY.caption,
+    color: COLORS.textMuted,
+  },
+  simulatorBox: {
+    marginTop: SPACING.sm,
+    paddingTop: SPACING.sm,
+    borderTopWidth: 1,
+    borderTopColor: COLORS.border,
+    gap: SPACING.xs,
+  },
+  simulatorTitle: {
+    ...TYPOGRAPHY.caption,
+    color: COLORS.textMuted,
+    fontWeight: '600',
+  },
+  simulatorActions: {
+    flexDirection: 'row',
+    gap: SPACING.xs,
+  },
+  simulatorButton: {
+    flex: 1,
+  },
+});

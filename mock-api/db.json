@@ -1,0 +1,368 @@
+{
+  "users": [
+    {
+      "id": "usr-asego-001",
+      "name": "Rishabh Sharma",
+      "email": "rishabh@asego.in",
+      "phone": "+91 98204 51234",
+      "customerId": "ASG-CUST-48291",
+      "city": "Bengaluru, KA",
+      "memberSince": "2024-03-12"
+    }
+  ],
+  "policies": [
+    {
+      "id": "pol-001",
+      "policyNumber": "POL-TRV-2026-8841",
+      "planName": "Asego Global Travel Shield",
+      "insurerName": "Asego Travel Assistance LLP",
+      "category": "Travel",
+      "status": "Active",
+      "coverageAmount": 1500000,
+      "premiumAmount": 4850,
+      "billingFrequency": "Per Trip",
+      "startDate": "2026-10-01",
+      "expiryDate": "2027-03-31",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Priya Sharma (Spouse)",
+      "subjectSummary": "Europe Schengen • Multi-Country Cover",
+      "tpaHelpline": "1800-209-4560",
+      "deductible": 2500,
+      "benefits": [
+        "Emergency medical & dental evacuation up to ₹15L",
+        "Flight delay & missed connection reimbursement",
+        "Checked-in baggage loss & delay protection",
+        "24x7 passport & travel document assistance"
+      ]
+    },
+    {
+      "id": "pol-002",
+      "policyNumber": "POL-HLT-2026-4419",
+      "planName": "CarePlus Family Floater",
+      "insurerName": "Star-Asego Health Protect",
+      "category": "Health",
+      "status": "Active",
+      "coverageAmount": 1000000,
+      "premiumAmount": 24500,
+      "billingFrequency": "Annual",
+      "startDate": "2026-04-15",
+      "expiryDate": "2027-04-14",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Priya Sharma (Spouse)",
+      "subjectSummary": "2 Adults • Cashless Network (11,500+ Hospitals)",
+      "tpaHelpline": "1800-102-8899",
+      "deductible": 0,
+      "benefits": [
+        "100% cashless inpatient & ICU hospitalization",
+        "Pre-hospitalization (60 days) & post-hospitalization (90 days)",
+        "540+ daycare procedures covered from Day 1",
+        "Complimentary annual preventive health checkup"
+      ]
+    },
+    {
+      "id": "pol-003",
+      "policyNumber": "POL-GAD-2026-9920",
+      "planName": "Asego Device Secure Pro",
+      "insurerName": "Asego Lifestyle Protection",
+      "category": "Gadget",
+      "status": "Active",
+      "coverageAmount": 145000,
+      "premiumAmount": 6499,
+      "billingFrequency": "Annual",
+      "startDate": "2026-08-10",
+      "expiryDate": "2027-08-09",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Self-Insured Asset",
+      "subjectSummary": "Smartphone • IMEI ****4928",
+      "tpaHelpline": "1800-419-7733",
+      "deductible": 1500,
+      "benefits": [
+        "Accidental screen & liquid spill damage cover",
+        "Theft & burglary protection across India & abroad",
+        "Zero-depreciation authorized service repair",
+        "Doorstep pickup & standby device support"
+      ]
+    },
+    {
+      "id": "pol-004",
+      "policyNumber": "POL-MTR-2026-3057",
+      "planName": "DriveAssure Zero-Dep Motor",
+      "insurerName": "Asego Motor Shield",
+      "category": "Motor",
+      "status": "Active",
+      "coverageAmount": 1280000,
+      "premiumAmount": 18200,
+      "billingFrequency": "Annual",
+      "startDate": "2025-12-13",
+      "expiryDate": "2026-12-12",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Priya Sharma (Spouse)",
+      "subjectSummary": "KA-01-MX-4821 • SUV Comprehensive",
+      "tpaHelpline": "1800-266-3057",
+      "deductible": 2000,
+      "benefits": [
+        "Zero-depreciation bumper-to-bumper claim cover",
+        "24x7 roadside assistance & flatbed towing",
+        "Engine & gearbox hydrostatic lock protection",
+        "Personal accident cover for owner-driver up to ₹15L"
+      ]
+    },
+    {
+      "id": "pol-005",
+      "policyNumber": "POL-TRV-2025-1102",
+      "planName": "Asia Pacific Multi-Trip",
+      "insurerName": "Asego Travel Assistance LLP",
+      "category": "Travel",
+      "status": "Expired",
+      "coverageAmount": 800000,
+      "premiumAmount": 3900,
+      "billingFrequency": "Annual",
+      "startDate": "2025-06-01",
+      "expiryDate": "2026-05-31",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Priya Sharma (Spouse)",
+      "subjectSummary": "ASEAN & Japan • Frequent Flyer Plan",
+      "tpaHelpline": "1800-209-4560",
+      "deductible": 2000,
+      "benefits": [
+        "Medical emergency & repatriation up to ₹8L",
+        "Trip curtailment & hotel extension cover",
+        "Loss of checked baggage up to ₹75,000"
+      ]
+    },
+    {
+      "id": "pol-006",
+      "policyNumber": "POL-HLT-2025-7734",
+      "planName": "Critical Illness Top-Up",
+      "insurerName": "Star-Asego Health Protect",
+      "category": "Health",
+      "status": "Expired",
+      "coverageAmount": 500000,
+      "premiumAmount": 9100,
+      "billingFrequency": "Annual",
+      "startDate": "2025-01-15",
+      "expiryDate": "2026-01-14",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Arjun Sharma (Father)",
+      "subjectSummary": "36 Critical Conditions • Lump-Sum Benefit",
+      "tpaHelpline": "1800-102-8899",
+      "deductible": 0,
+      "benefits": [
+        "100% lump-sum payout upon confirmed diagnosis",
+        "Second medical opinion with specialist panel",
+        "Tax benefit eligibility under Section 80D"
+      ]
+    },
+    {
+      "id": "pol-007",
+      "policyNumber": "POL-GAD-2025-6180",
+      "planName": "Laptop Accidental Cover",
+      "insurerName": "Asego Lifestyle Protection",
+      "category": "Gadget",
+      "status": "Cancelled",
+      "coverageAmount": 95000,
+      "premiumAmount": 4200,
+      "billingFrequency": "Annual",
+      "startDate": "2025-09-01",
+      "expiryDate": "2026-08-31",
+      "holderName": "Rishabh Sharma",
+      "nomineeName": "Self-Insured Asset",
+      "subjectSummary": "Workstation Laptop • Replaced with Corporate Plan",
+      "tpaHelpline": "1800-419-7733",
+      "deductible": 1000,
+      "cancellationReason": "Cancelled on customer request (covered under employer device policy)",
+      "benefits": [
+        "Hardware surge & accidental drop protection",
+        "Authorized OEM repair center reimbursement"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-001",
+      "claimNumber": "CLM-2026-9014",
+      "policyId": "pol-001",
+      "policyNumber": "POL-TRV-2026-8841",
+      "planName": "Asego Global Travel Shield",
+      "claimType": "Baggage Delay / Loss",
+      "incidentDate": "2026-11-18",
+      "submittedAt": "2026-11-19T10:25:00.000Z",
+      "estimatedAmount": 18500,
+      "description": "Checked suitcase delayed by 22 hours upon arrival at Frankfurt Airport (LH-755). Essential winter clothing and toiletries purchased with airline PIR reference.",
+      "status": "Under review",
+      "documents": [
+        {
+          "id": "doc-seed-1",
+          "name": "Airline_PIR_LH755.pdf",
+          "size": 412800,
+          "mimeType": "application/pdf",
+          "uri": "mock://pir-lh755.pdf",
+          "isImage": false
+        },
+        {
+          "id": "doc-seed-2",
+          "name": "Essential_Purchase_Receipt.jpg",
+          "size": 1248500,
+          "mimeType": "image/jpeg",
+          "uri": "",
+          "isImage": true
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "Submitted",
+          "state": "completed",
+          "timestamp": "2026-11-19T10:25:00.000Z",
+          "note": "Claim registered with 2 supporting documents."
+        },
+        {
+          "stage": "Under review",
+          "state": "current",
+          "timestamp": "2026-11-21T14:10:00.000Z",
+          "note": "Assessor verifying PIR report with Lufthansa records."
+        },
+        {
+          "stage": "Decision",
+          "state": "upcoming",
+          "note": "Approval or rejection expected within 48 business hours."
+        }
+      ]
+    },
+    {
+      "id": "clm-002",
+      "claimNumber": "CLM-2026-8842",
+      "policyId": "pol-002",
+      "policyNumber": "POL-HLT-2026-4419",
+      "planName": "CarePlus Family Floater",
+      "claimType": "Hospitalization / Medical",
+      "incidentDate": "2026-10-08",
+      "submittedAt": "2026-10-10T09:15:00.000Z",
+      "estimatedAmount": 42000,
+      "approvedAmount": 42000,
+      "description": "Daycare arthroscopic procedure at Manipal Hospital, Old Airport Road. Final discharge summary and itemized pharmacy bills uploaded.",
+      "status": "Approved",
+      "documents": [
+        {
+          "id": "doc-seed-3",
+          "name": "Discharge_Summary_Manipal.pdf",
+          "size": 890240,
+          "mimeType": "application/pdf",
+          "uri": "mock://discharge.pdf",
+          "isImage": false
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "Submitted",
+          "state": "completed",
+          "timestamp": "2026-10-10T09:15:00.000Z",
+          "note": "Medical claim packet received."
+        },
+        {
+          "stage": "Under review",
+          "state": "completed",
+          "timestamp": "2026-10-11T16:40:00.000Z",
+          "note": "Clinical audit & TPA tariff verification completed."
+        },
+        {
+          "stage": "Approved",
+          "state": "completed",
+          "timestamp": "2026-10-13T11:20:00.000Z",
+          "note": "Approved for ₹42,000 • NEFT settlement processed."
+        }
+      ]
+    },
+    {
+      "id": "clm-003",
+      "claimNumber": "CLM-2026-8790",
+      "policyId": "pol-003",
+      "policyNumber": "POL-GAD-2026-9920",
+      "planName": "Asego Device Secure Pro",
+      "claimType": "Accidental Damage",
+      "incidentDate": "2026-11-23",
+      "submittedAt": "2026-11-24T18:05:00.000Z",
+      "estimatedAmount": 28900,
+      "description": "Device slipped on concrete steps causing shattered OLED front display and touch dead-zone. Authorized service center repair estimate attached.",
+      "status": "Submitted",
+      "documents": [
+        {
+          "id": "doc-seed-4",
+          "name": "Service_Center_Estimate.pdf",
+          "size": 318400,
+          "mimeType": "application/pdf",
+          "uri": "mock://estimate.pdf",
+          "isImage": false
+        },
+        {
+          "id": "doc-seed-5",
+          "name": "Damaged_Screen_Front.jpg",
+          "size": 954000,
+          "mimeType": "image/jpeg",
+          "uri": "",
+          "isImage": true
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "Submitted",
+          "state": "current",
+          "timestamp": "2026-11-24T18:05:00.000Z",
+          "note": "Claim queued for initial desk triage."
+        },
+        {
+          "stage": "Under review",
+          "state": "upcoming",
+          "note": "Pending assignment to device claims assessor."
+        },
+        {
+          "stage": "Decision",
+          "state": "upcoming",
+          "note": "Pickup & repair authorization after inspection."
+        }
+      ]
+    },
+    {
+      "id": "clm-004",
+      "claimNumber": "CLM-2025-7410",
+      "policyId": "pol-005",
+      "policyNumber": "POL-TRV-2025-1102",
+      "planName": "Asia Pacific Multi-Trip",
+      "claimType": "Trip Cancellation",
+      "incidentDate": "2026-03-14",
+      "submittedAt": "2026-03-16T12:30:00.000Z",
+      "estimatedAmount": 34000,
+      "description": "Voluntary rescheduling of Tokyo return flight due to extended client workshop.",
+      "status": "Rejected",
+      "documents": [
+        {
+          "id": "doc-seed-6",
+          "name": "Booking_Change_Invoice.pdf",
+          "size": 256000,
+          "mimeType": "application/pdf",
+          "uri": "mock://booking.pdf",
+          "isImage": false
+        }
+      ],
+      "timeline": [
+        {
+          "stage": "Submitted",
+          "state": "completed",
+          "timestamp": "2026-03-16T12:30:00.000Z",
+          "note": "Claim registered by policyholder."
+        },
+        {
+          "stage": "Under review",
+          "state": "completed",
+          "timestamp": "2026-03-18T11:00:00.000Z",
+          "note": "Reviewed against policy wording Section 4.2."
+        },
+        {
+          "stage": "Rejected",
+          "state": "rejected",
+          "timestamp": "2026-03-19T15:45:00.000Z",
+          "note": "Rejected: Voluntary schedule changes are excluded from Trip Cancellation cover."
+        }
+      ]
+    }
+  ]
+}
