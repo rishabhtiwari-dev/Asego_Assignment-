@@ -76,11 +76,28 @@ npm run android    # in a second terminal
 
 ### Using json-server instead of the bundled JSON (optional)
 
-```bash
-npm run api        # serves mock-api/db.json on port 3001
-```
+You don't need this to try the app. The APK uses the bundled JSON by default and works on any phone without a server. json-server mode is there if you want the data to come from a real HTTP API.
 
-Then in the app go to **Account → API Source → json-server**. The default URL `http://10.0.2.2:3001` works on the Android emulator. On a real phone, use your computer's local IP (for example `http://192.168.1.5:3001`), and make sure both are on the same Wi-Fi.
+1. Clone the repo and install dependencies:
+   ```bash
+   git clone https://github.com/rishabhtiwari-dev/Asego_Assignment-.git
+   cd Asego_Assignment-
+   npm install
+   ```
+2. Start the server (keep this terminal open):
+   ```bash
+   npm run api        # serves mock-api/db.json on port 3001
+   ```
+3. In the app, go to **Account → API Source → json-server**, enter the URL below, and tap **Apply & Sync Server**.
+
+| Where the app runs | URL to use |
+|---|---|
+| Android emulator | `http://10.0.2.2:3001` (already the default) |
+| Real phone | `http://<your-computer-IP>:3001`, for example `http://192.168.1.5:3001` |
+
+`10.0.2.2` only works inside the emulator, where it points to your computer. A real phone needs your computer's local IP: run `ipconfig` on Windows (look for "IPv4 Address") or `ipconfig getifaddr en0` on a Mac. The phone and computer must be on the same Wi-Fi.
+
+If the app shows "Request timed out", check that `npm run api` is still running, that the IP is correct, and that your firewall allows Node.js on port 3001. To go back to the bundled data, switch API Source to **Local JSON (APK)**.
 
 ### Checks
 
